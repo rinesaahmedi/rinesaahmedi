@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Rinesa 👋
 
-<!--
-**rinesaahmedi/rinesaahmedi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer based in Prishtina, focused on building modern web applications using Next.js, Node.js, Python, and Java.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Next.js
+* React
+* Node.js
+* Python
+* Java
+* TypeScript
+* PostgreSQL
+
+## Experience
+
+* Full-Stack Developer at PrimEx
+* Former Software Developer Intern at Cohax LLC
+
+## Currently
+
+* Building modern full-stack applications
+* Learning scalable software architecture
+* Exploring AI-assisted development workflows
+* Looking for international opportunities across Europe
+
+## Connect
+
+* LinkedIn: https://www.linkedin.com/in/rinesa-ahmedi-225249301/
