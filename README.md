@@ -1,29 +1,9 @@
-# Hi, I'm Rinesa 👋
+# Rinesa Ahmedi
 
-Full-Stack Developer based in Prishtina, focused on building modern web applications using Next.js, Node.js, Python, and Java.
+I'm a Software Developer at PRIMEX, where I work on full-stack development, integrate AI features, and build tools for data processing and workflow automation. I'm currently training in Data Engineering at Creative Hub, working with Python, SQL, PySpark, and PostgreSQL.
 
-## Tech Stack
+## Featured project
 
-* Next.js
-* React
-* Node.js
-* Python
-* Java
-* TypeScript
-* PostgreSQL
+[Wavely — Playlist Analytics Lakehouse](https://github.com/rinesaahmedi/capstone-c-wavely-lakehouse) is my Creative Hub capstone. Its PySpark ETL pipeline turns daily playlist snapshots into analytics tables using Bronze, Silver, and Gold layers (Medallion Architecture). It supports incremental processing and checks for duplicate keys, incomplete snapshots, and discrepancies in track counts.
 
-## Experience
-
-* Full-Stack Developer at PrimEx
-* Former Software Developer Intern at Cohax LLC
-
-## Currently
-
-* Building modern full-stack applications
-* Learning scalable software architecture
-* Exploring AI-assisted development workflows
-* Looking for international opportunities across Europe
-
-## Connect
-
-* LinkedIn: https://www.linkedin.com/in/rinesa-ahmedi-225249301/
+[LinkedIn](https://www.linkedin.com/in/rinesa-ahmedi-225249301/)
